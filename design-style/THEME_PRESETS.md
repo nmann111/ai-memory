@@ -7,7 +7,7 @@ updated: 2026-12-03
 
 # Copy-Paste CSS Theme Presets
 
-Ready-to-use `:root` token blocks extracted from `d:\automation`.
+Ready-to-use `:root` token blocks extracted from `d:\automation` (including `builds/`).
 
 ## 1. Strata Forge (`localhub`, `strata`)
 ```css
@@ -119,6 +119,41 @@ Ready-to-use `:root` token blocks extracted from `d:\automation`.
   --mono: "JetBrains Mono", ui-monospace, monospace;
 }
 ```
+
+## 6. Signal Downlink (`video-downloader`)
+```css
+:root {
+  --bg: #07090d;
+  --bg-elev: #10151d;
+  --ink: #eef2f6;
+  --muted: #8b97a8;
+  --line: rgba(238, 242, 246, 0.1);
+  --signal: #3dffa8;
+  --signal-dim: rgba(61, 255, 168, 0.14);
+  --warn: #ffb454;
+  --danger: #ff6b7a;
+  --ok: #3dffa8;
+  --radius: 18px;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+```
+*Atmosphere*: Fixed subtle SVG fractal-noise `.noise` overlay (`opacity: 0.045`, `pointer-events: none`).
+
+## 7. Zinc Glass (`enginner tool kit`)
+```css
+:root {
+  --bg: #09090b;
+  --foreground: #e4e4e7;
+  --glass: rgba(24, 24, 27, 0.7);
+  --border-subtle: rgba(255, 255, 255, 0.05);
+  --accent-blue: #2563eb;
+  --accent-emerald: #10b981;
+  --scroll-track: #18181b;
+  --scroll-thumb: #27272a;
+}
+```
+*Card*: `background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--border-subtle);`
 
 ## Shared Thin Dark Scrollbar
 ```css
